@@ -1,6 +1,6 @@
 
 # CoinMP
-![](CoinMP_Logo_Tiny.jpg)
+![](Home/CoinMP_Logo_Tiny.jpg)
 
 
 CoinMP is a C-API library that supports most of the functionality of CLP (Coin LP), 
@@ -40,19 +40,19 @@ steps to obtain CoinMP using the TortoiseSVN client.
 
 
 
- ![](tortoiseSvnCheckoutPopup.jpg)
+ ![](Home/tortoiseSvnCheckoutPopup.jpg)
 
 
  * In the *URL of Repository* field enter `https://projects.coin-or.org/svn/CoinMP/trunk` and in the *Checkout directory* field enter `CoinMP`.
 
 
- ![](tortoiseSvnCheckout.jpg)
+ ![](Home/tortoiseSvnCheckout.jpg)
 
 
  * When the checkout is complete the following window will be displayed:
 
 
- ![](tortoiseSvnCheckoutFinished.jpg)
+ ![](Home/tortoiseSvnCheckoutFinished.jpg)
  
 
 ----------
