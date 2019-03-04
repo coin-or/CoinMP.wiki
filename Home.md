@@ -120,12 +120,4 @@ If you download the CoinMP package, you get [these](https://projects.coin-or.org
 
  * [COIN-OR Initiative](http://www.coin-or.org/)
  * [coin-discuss mailing list](http://list.coin-or.org/mailman/listinfo/coin-discuss)
- * [Report a bug](http://projects.coin-or.org/CoinMP/newticket)
-
----
-
-Attachments:
- * [CoinMP_Logo_Tiny.jpg](Home/CoinMP_Logo_Tiny.jpg)
- * [tortoiseSvnCheckoutPopup.jpg](Home/tortoiseSvnCheckoutPopup.jpg)
- * [tortoiseSvnCheckout.jpg](Home/tortoiseSvnCheckout.jpg)
- * [tortoiseSvnCheckoutFinished.jpg](Home/tortoiseSvnCheckoutFinished.jpg)
+ * [Report a bug](https://github.com/coin-or/CoinMP/issues/new)
